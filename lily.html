@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kailey's 7th Birthday</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap">
+<style>
+:root{--blush:#fbe7ea;--petal:#f4cfd7;--rose:#d9899e;--deep:#963a58;--ink:#4a2b38;--lilac:#c3b0e3;--lavender:#efe9f8;--mint:#a9d8c4;--mintwash:#e8f5ee;--cream:#fdf8ef;--gold:#b9975b;--script:'Pinyon Script',cursive;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--blush);color:var(--ink);font:400 16px/1.7 var(--sans);text-align:center;overflow-x:hidden}[hidden]{display:none!important}main,#cover{max-width:460px;margin:auto}main{background:var(--cream);box-shadow:0 0 40px #963a581f}section{position:relative;padding:72px 24px;display:flex;flex-direction:column;align-items:center;gap:20px;overflow:hidden}.blush{background:var(--blush)}.lav{background:var(--lavender)}.mintbg{background:var(--mintwash)}.cream{background:var(--cream)}h1,h2,h3,p{margin:0}h2{font:500 italic 36px/1.15 var(--serif);color:var(--deep)}h3{font:600 26px/1.2 var(--serif)}.caps{text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:500}.script{font:400 clamp(52px,17vw,76px)/1.15 var(--script);color:var(--deep)}button,.btn{font:500 13px var(--sans);text-transform:uppercase;letter-spacing:.12em;padding:13px 24px;border-radius:999px;border:1px solid var(--gold);background:var(--deep);color:#fff;text-decoration:none;cursor:pointer;display:inline-block}button:disabled{opacity:.55;cursor:not-allowed}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.fly{width:36px;height:29px;--w:var(--rose);flex:none;pointer-events:none;overflow:visible}.fly use{animation:flap 1.6s ease-in-out infinite;transform-origin:center}@keyframes flap{50%{transform:scaleX(.55)}}.corner{position:absolute;top:16px;width:42px;height:34px}.tl{left:12px;rotate:-24deg}.tr{right:14px;top:34px;width:30px;height:24px;rotate:22deg}.rule{display:flex;align-items:center;gap:10px;width:min(240px,100%)}.rule:before,.rule:after{content:"";height:1px;flex:1;background:var(--gold)}.rule .fly{width:30px;height:24px}#sky{position:fixed;inset:0;pointer-events:none;z-index:8;overflow:hidden}#sky .fly{position:absolute;opacity:.75;animation:drift 19s ease-in-out infinite}#sky .fly:nth-child(1){left:2%;top:62%;width:28px}#sky .fly:nth-child(2){right:3%;top:30%;width:22px;--w:var(--lilac);animation-duration:23s}#sky .fly:nth-child(3){left:8%;top:14%;width:18px;--w:var(--mint);animation-duration:27s}@keyframes drift{25%{translate:26px -60px;rotate:14deg}50%{translate:-6px -110px;rotate:-10deg}75%{translate:30px -40px;rotate:8deg}}
+#cover{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;padding:120px 24px 60px;background:radial-gradient(circle at 50% 30%,var(--cream),var(--blush) 70%)}.env{position:relative;width:min(400px,90vw);aspect-ratio:3/2.1;margin-top:120px;filter:drop-shadow(0 16px 22px #963a5838)}.back,.front,.flaps{position:absolute;inset:0;border-radius:6px}.back{background:var(--rose)}.front{z-index:3;background:var(--petal);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}.flaps{z-index:3;width:100%;height:100%;fill:none;stroke:var(--gold);stroke-width:1;pointer-events:none}.letter{position:absolute;z-index:2;left:7%;right:7%;bottom:8%;height:125%;background:var(--cream);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-7px;border-radius:200px 200px 6px 6px;padding:34px 12px 0;transition:transform .9s ease .15s}.letter b{display:block;font:400 36px/1.3 var(--script);color:var(--deep)}#seal{position:absolute;z-index:5;left:50%;top:55%;transform:translate(-50%,-50%);width:82px;height:82px;padding:0;border-radius:50%;background:var(--deep);border:2px solid var(--gold);outline:1px solid white;outline-offset:-7px;font:400 30px var(--script);text-transform:none;letter-spacing:0;animation:pulse 2.2s infinite}.env .fly{position:absolute;z-index:4}.open .letter{transform:translateY(-35%)}.open #seal{opacity:0;pointer-events:none;transition:opacity .2s}@keyframes pulse{50%{box-shadow:0 0 0 12px #b9975b40}}
+/* Main birthday photo */
+#mainPhoto {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+
+    background-image: url("kailey/photo4.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 999px 999px 5px 5px;
+    overflow: hidden;
+}
+
+/* Original elegant photo frames */
+.arch {
+    width: min(280px, 100%);
+    padding: 9px;
+    border: 1px solid var(--gold);
+    border-radius: 999px 999px 10px 10px;
+    background: var(--cream);
+}
+
+.photo {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    border-radius: 999px 999px 5px 5px;
+    border: 1px solid var(--gold);
+    background: linear-gradient(
+        var(--lavender),
+        var(--blush)
+    ) center / cover;
+    background-repeat: no-repeat;
+    display: grid;
+    place-items: center;
+    color: var(--deep);
+    font: 400 46px var(--script);
+}
+
+/* Original gallery layout */
+#shots {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    width: 100%;
+    max-width: 340px;
+}
+
+#shots .arch {
+    width: 100%;
+    padding: 6px;
+    margin: 0;
+}
+
+#shots .arch:first-child {
+    grid-column: 1 / -1;
+    width: 70%;
+    justify-self: center;
+}
+
+#shots .photo {
+    font-size: 30px;
+}
+
+/* Birthday name styling */
+#hero .script {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.05;
+}
+
+#hero .script em {
+    font: 500 italic 22px/2 var(--serif);
+}
+
+/* Birthday date */
+.date {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.date span {
+    width: 100px;
+    border-block: 1px solid var(--gold);
+    padding: 8px 0;
+    letter-spacing: .1em;
+}
+
+.date strong {
+    font: 500 58px/1 var(--serif);
+    color: var(--deep);
+    letter-spacing: 0;
+}
+
+/* Venue information */
+.place {
+    width: 100%;
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    outline: 1px solid var(--gold);
+    outline-offset: -7px;
+    border-radius: 160px 160px 12px 12px;
+    padding: 48px 24px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Dress code colors */
+.swatches {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.swatches i {
+    width: 46px;
+    height: 60px;
+    border-radius: 999px 999px 10px 10px;
+    border: 3px solid var(--cream);
+    box-shadow: 0 0 0 1px var(--gold);
+}
+
+/* Countdown */
+#count {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    font-variant-numeric: tabular-nums;
+}
+
+#count div {
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 999px 999px 8px 8px;
+    padding: 20px 0 12px;
+    font: 600 30px/1.2 var(--serif);
+    color: var(--deep);
+}
+
+#count span {
+    display: block;
+    font: 500 10px var(--sans);
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--ink);
+}
+
+/* RSVP form */
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 18px;
+    padding: 28px 22px;
+    text-align: left;
+}
+
+form button {
+    align-self: center;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+input,
+select {
+    font: 400 16px var(--sans);
+    padding: 11px 12px;
+    border: 1px solid var(--rose);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--ink);
+    width: 100%;
+}
+
+#memberList {
+    display: grid;
+    gap: 8px;
+}
+
+#memberList label {
+    flex-direction: row;
+    align-items: center;
+}
+
+#memberList input {
+    width: auto;
+}
+
+#note {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Music button */
+#music {
+    position: fixed;
+    z-index: 9;
+    right: 12px;
+    bottom: 14px;
+    padding: 10px 16px;
+    font-size: 11px;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Footer */
+footer {
+    height: 60px;
+}
+
+@media (max-width: 360px) {
+    section {
+        padding-inline: 16px;
+    }
+
+    .date span {
+        width: 82px;
+        font-size: 10px;
+    }
+}
+/* ===================================
+   RESPONSIVE BIRTHDAY INVITATION
+   =================================== */
+
+/* ALL DEVICES */
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+main,
+#cover {
+    width: 100%;
+    max-width: 460px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section {
+    width: 100%;
+    min-width: 0;
+}
+
+img,
+svg {
+    max-width: 100%;
+}
+
+.arch,
+.photo,
+.place,
+form {
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+    overflow-wrap: break-word;
+}
+
+/* ENVELOPE */
+.env {
+    width: min(400px, 90%);
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.letter {
+    min-width: 0;
+}
+
+.letter b {
+    font-size: clamp(24px, 7vw, 36px);
+    overflow-wrap: anywhere;
+}
+
+/* PHOTOS */
+#mainPhoto,
+.photo {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background-size: cover;
+    background-position: center;
+}
+
+#shots {
+    width: 100%;
+    max-width: 340px;
+}
+
+/* BUTTONS */
+button,
+.btn {
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+}
+
+/* RSVP */
+form {
+    min-width: 0;
+}
+
+input,
+select {
+    min-width: 0;
+}
+
+/* ===================================
+   SMALL MOBILE PHONES
+   320px - 375px
+   =================================== */
+
+@media (max-width: 375px) {
+
+    section {
+        padding: 55px 16px;
+        gap: 16px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 23px;
+    }
+
+    .script {
+        font-size: clamp(45px, 14vw, 58px);
+    }
+
+    #hero .script em {
+        font-size: 19px;
+    }
+
+    .caps {
+        font-size: 10px;
+        letter-spacing: .14em;
+    }
+
+    .arch {
+        width: min(250px, 100%);
+    }
+
+    #shots {
+        gap: 10px;
+    }
+
+    .date {
+        gap: 7px;
+    }
+
+    .date span {
+        width: 75px;
+        font-size: 10px;
+    }
+
+    .date strong {
+        font-size: 48px;
+    }
+
+    .place {
+        padding: 45px 16px 25px;
+    }
+
+    #count {
+        gap: 5px;
+    }
+
+    #count div {
+        font-size: 25px;
+        padding: 15px 0 10px;
+    }
+
+    #count span {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    form {
+        padding: 22px 15px;
+    }
+
+    .swatches i {
+        width: 38px;
+        height: 52px;
+    }
+
+    #cover {
+        padding: 80px 16px 45px;
+    }
+
+    .env {
+        margin-top: 90px;
+    }
+
+    #seal {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* ===================================
+   STANDARD MOBILE PHONES
+   376px - 600px
+   =================================== */
+
+@media (min-width: 376px) and (max-width: 600px) {
+
+    section {
+        padding: 65px 22px;
+    }
+
+    .script {
+        font-size: clamp(55px, 15vw, 72px);
+    }
+
+    .arch {
+        width: min(280px, 100%);
+    }
+
+    #shots {
+        max-width: 340px;
+    }
+
+    .date strong {
+        font-size: 55px;
+    }
+
+    #cover {
+        padding-inline: 20px;
+    }
+}
+
+/* ===================================
+   TABLETS
+   601px - 1024px
+   =================================== */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    body {
+        background: var(--blush);
+    }
+
+    main,
+    #cover {
+        max-width: 560px;
+    }
+
+    section {
+        padding: 80px 40px;
+        gap: 24px;
+    }
+
+    h2 {
+        font-size: 42px;
+    }
+
+    .script {
+        font-size: 80px;
+    }
+
+    .arch {
+        width: 320px;
+    }
+
+    #shots {
+        max-width: 420px;
+    }
+
+    .date strong {
+        font-size: 65px;
+    }
+
+    .place {
+        max-width: 460px;
+    }
+
+    form {
+        max-width: 460px;
+    }
+
+    #cover .env {
+        width: min(420px, 85%);
+    }
+}
+
+/* ===================================
+   LAPTOPS AND DESKTOPS
+   1025px AND ABOVE
+   =================================== */
+
+@media (min-width: 1025px) {
+
+    body {
+        background:
+            linear-gradient(
+                135deg,
+                var(--blush),
+                var(--lavender),
+                var(--mintwash)
+            );
+    }
+
+    main,
+    #cover {
+        max-width: 600px;
+    }
+
+    main {
+        box-shadow: 0 0 60px #963a5825;
+    }
+
+    section {
+        padding: 90px 55px;
+        gap: 25px;
+    }
+
+    h2 {
+        font-size: 44px;
+    }
+
+    .script {
+        font-size: 85px;
+    }
+
+    .arch {
+        width: 340px;
+    }
+
+    #shots {
+        max-width: 440px;
+    }
+
+    .date strong {
+        font-size: 70px;
+    }
+
+    .place,
+    form {
+        max-width: 480px;
+    }
+
+    #cover .env {
+        width: 440px;
+    }
+}
+
+/* ===================================
+   LANDSCAPE MODE
+   =================================== */
+
+@media (orientation: landscape) and (max-height: 500px) {
+
+    #cover {
+        min-height: 100svh;
+        padding: 35px 20px;
+        gap: 18px;
+    }
+
+    .env {
+        width: min(280px, 65vw);
+        margin-top: 65px;
+    }
+
+    section {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+}
+
+/* ===================================
+   ACCESSIBILITY
+   =================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="butterfly" viewBox="-50 -40 100 80"><g stroke="#b9975b" stroke-width="1.2" style="fill:var(--w)"><path d="M-2-6C-12-34-44-40-47-24C-50-8-28 2-2 1Z" fill-opacity=".8"/><path d="M-2 3C-26 2-40 16-32 29C-23 40-7 28-2 8Z" fill-opacity=".55"/><path d="M2-6C12-34 44-40 47-24C50-8 28 2 2 1Z" fill-opacity=".8"/><path d="M2 3C26 2 40 16 32 29C23 40 7 28 2 8Z" fill-opacity=".55"/></g><path fill="none" stroke="#fff" stroke-width="1" d="M-6-5Q-22-22-40-23M-6 6Q-18 12-27 26M6-5Q22-22 40-23M6 6Q18 12 27 26"/><path fill="none" stroke="#4a2b38" stroke-width="1.4" stroke-linecap="round" d="M0-12Q-4-26-12-32M0-12Q4-26 12-32"/><ellipse rx="2.6" ry="17" fill="#4a2b38"/></symbol></svg>
+<div id="sky" aria-hidden="true"></div>
+<div id="cover"><p class="caps">You're Invited to a Magical 7th Birthday</p><div class="env"><div class="back"></div><div class="letter"><p class="caps">You're Invited!</p><b data-t="name"></b><p class="caps">Is Turning Seven</p></div><div class="front"></div><svg class="flaps" viewBox="0 0 300 210" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L150 116L300 0M0 210L120 93M300 210L180 93"/></svg><button id="seal" aria-label="Open invitation" type="button"></button></div><p class="caps">Tap the seal to open</p></div>
+<main id="invite" hidden>
+<section id="hero" class="blush">
+<div class="arch">
+    <div class="photo" id="mainPhoto"></div>
+</div>
+
+    <p class="caps">A Little Butterfly</p>
+
+    <h1 class="script" id="names"></h1>
+
+    <div class="rule"></div>
+
+    <div class="date caps">
+        <span id="month"></span>
+        <strong id="day"></strong>
+        <span id="weekday"></span>
+    </div>
+
+    <p data-t="message"></p>
+
+</section>
+</div>
+<section class="cream"><h2>Where to find us</h2><div class="rule"></div><div id="places" style="display:contents"></div></section>
+<section id="gallery" class="lav"><h2>Seven &amp; Blooming</h2><div class="rule"></div><div id="shots"></div></section>
+<section class="blush"><h2>Dress code</h2><div class="rule"></div><p data-t="dressNote"></p><div class="swatches" id="swatches"></div><h3>Colors to Avoid</h3><p>We kindly request our guests to refrain from wearing these colors.</p><div class="swatches" id="restrictedSwatches"></div></section>
+<section class="cream"><h2>Kailey's Seven</h2><div class="rule"></div><p>Meet the special people who will be part of Kailey's magical 7th birthday celebration!</p><a href="list.html" class="btn">View the List of 7s 🦋</a></section>
+<section class="mintbg" id="countdown"><h2>Counting the days</h2><div class="rule"></div><div id="count" aria-live="off"></div></section>
+<section class="lav"><h2>Kindly reply</h2><div class="rule"></div><p data-t="rsvpNote"></p><div id="rsvp" style="display:contents"></div></section>
+<section class="blush"><p class="script">See you there</p><div class="rule"></div><p class="caps">With Love,</p><h3>Kailey &amp; Family</h3><footer></footer></section>
+<button id="music" type="button" aria-pressed="false"><span aria-hidden="true">♫</span><span id="musicText">Play music</span></button>
+</main>
+<script>
+'use strict';
+const CONFIG={
+ name:'Kailey Levina',age:7,date:'2027-01-06T18:00:00+08:00',
+ message:'Join us for a magical celebration filled with love, laughter, and butterflies as Kailey turns seven!',
+ mainPhoto: 'kailey/photo4.png' ,gallery:['kailey/photo1.jpg','kailey/photo2.png','kailey/photo3.png'],
+ places:[{title:'Birthday Celebration',name:'Sto. Nino Village Pavilion',address:'Saint Agnes Street, Muntinlupa City',time:'6:00 PM',map:'https://www.bing.com/maps?q=Sto.+Nino+Village+Pavilion+Muntinlupa'}],
+ dressNote:'Come dressed in your prettiest pastel colors! Kindly avoid wearing the restricted colors shown below.',
+ colors:['#d5c8ea','#cde8dc','#f7eedc','#D3D3D3','#AEC6CF'],restrictedColors:['#f2c9d1','#d9899e'],
+ rsvpNote:'Please confirm your attendance before January 3, 2027.',googleForm:'',music:''
+};
+const FAMILY_LIST={
+ Galanto:['Miramar','Jarah Mariz','Keiandra','Keanna Laureen','Ma. Jolina','Mark John','Jesah','Alexandra','Axel','Liam','Tito Irwin','Tita Rose','Tito Mac'],
+ Magnaye:['Tito Tems','Tita Ehlyn','JD','Angela'],
+ Beredo:['Tito Phil','Tita Ice','Matt'],
+ Almontero:['Mia','Kathnyz','Kathryna','James Andrew'],
+ Argame:['Mae','Keinz','Kayelene'],Haldos:['Mark Joseph'],Maming:['Jovet','Snow'],
+ Wick:['Lolo Redden','Lola Tere','Allen','Mia','Kayla','Nanay Meding','Lolo Vinvin','Lola B','Tito Clark','Tita Reyn','Reirei','Tito Vince','Tita Anne','Tita Nicole'],
+ Quimoyog:['Jace','Lara','Laia'],Lenguaje:['Lola Mi','Lolo Dad','Tita Margaux'],
+ Garalde:['Lolo','Tita Mona','Lolo Jr.','Lola Precy','Jhucylyn','Tita Analyn','Tita Isay','Ava','Tito Henry','Tita Vane','Tito Cedric','Tita Celine','Tito Kambal 1 & 2','Tito Toto','Tita Irene','Tito AJ','Tito Thea','Tito Pheovo','Ate Neth'],
+ Arellano:['Tito JC','Tita Bebe'],Gallanosa:['Lola Pupe','Tita Madel'],Villareal:['Nanay Tess','Alena','Gab'],Brosas:['Tita Meanne','Tito Mike','JM','Adeena'],
+ Perez:['Tito Alvin','Tita Mafi','Tami'],Argana:['Tito Aweng','Tita Pamela Janine','Jaweng'],Borero:['Tito Bochok','Tita Hazel'],Misola:['Tita Aly','Baobao'],Ramos:['Tito Rodel','Tita Jam'],Balingasa:['Tito Johncess','Angge','Elie'],
+ Esquivel:['Tito Pipen','Tita Melay','Pipa','Priam'],Zeranosa:['Tito Kulot'],VolleyFriends:['Japs','Kyle','Dell','Diane'],Arevalo:['Tito Ume','Tita Jelai','Jeyjey'],Ancero:['Sir Mar','Mam Jojie','Son 1','Son 2'],
+ "Kailey's Friend":['Chealsy & Tita Avi','Scarlet & Tita Erica','Catalina & Tita Joy']
+};
+const $=id=>document.getElementById(id);
+const el=(tag,props={})=>Object.assign(document.createElement(tag),props);
+const fly = () => {
+    const svg = document.createElementNS(
+        'http://www.w3.org/2000/svg', 'svg'
+    );
+
+    svg.setAttribute('class', 'fly');
+    svg.setAttribute('viewBox', '-50 -40 100 80');
+    svg.setAttribute('aria-hidden', 'true');
+
+    const use = document.createElementNS(
+        'http://www.w3.org/2000/svg', 'use'
+    );
+
+    use.setAttribute('href', '#butterfly');
+    svg.append(use);
+
+    return svg;
+};
+for(let i=0;i<3;i++)$('sky').append(fly());
+document.querySelectorAll('section').forEach(section=>{const a=fly(),b=fly();a.classList.add('corner','tl');b.classList.add('corner','tr');a.style.setProperty('--w','var(--rose)');b.style.setProperty('--w','var(--lilac)');section.prepend(b);section.prepend(a);const rule=section.querySelector('.rule');if(rule)rule.append(fly());});
+document.querySelectorAll('[data-t]').forEach(n=>{n.textContent=CONFIG[n.dataset.t]??'';});
+$('seal').textContent=CONFIG.name.charAt(0);
+$('names').append(el('span',{textContent:CONFIG.name}),el('em',{textContent:'is turning'}),el('span',{textContent:String(CONFIG.age)}));
+function photo(node, src) {
+    node.textContent = CONFIG.name.charAt(0);
+
+    if (!src) return;
+
+    const img = new Image();
+
+    img.onload = () => {
+        node.style.backgroundImage = `url("${src}")`;
+        node.style.backgroundSize = "cover";
+        node.style.backgroundPosition = "center";
+        node.style.backgroundRepeat = "no-repeat";
+        node.textContent = "";
+    };
+
+    img.onerror = () => {
+        console.error("Photo not found:", src);
+        node.textContent = CONFIG.name.charAt(0);
+    };
+
+    img.src = src;
+}
+CONFIG.gallery.forEach(src=>{const d=el('div',{className:'arch'}),p=el('div',{className:'photo'});photo(p,src);d.append(p);$('shots').append(d);});
+const when=new Date(CONFIG.date);const fmt=o=>new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Manila',...o}).format(when);
+$('month').textContent=fmt({month:'long'});$('day').textContent=fmt({day:'numeric'});$('weekday').textContent=fmt({weekday:'long'});
+CONFIG.places.forEach(p=>{const d=el('div',{className:'place'});d.append(el('p',{className:'caps',textContent:p.title+' · '+p.time}),el('h2',{textContent:p.name}),el('p',{textContent:p.address}),el('a',{className:'btn',href:p.map,target:'_blank',rel:'noopener noreferrer',textContent:'Open Maps'}));$('places').append(d);});
+CONFIG.colors.forEach(c=>{const i=el('i');i.style.background=c;$('swatches').append(i);});CONFIG.restrictedColors.forEach(c=>{const i=el('i');i.style.background=c;$('restrictedSwatches').append(i);});
+function tick(){let s=Math.max(0,Math.floor((when-Date.now())/1000));const parts=[['days',86400],['hours',3600],['mins',60],['secs',1]].map(([n,v])=>{const q=Math.floor(s/v);s%=v;return `<div>${q}<span>${n}</span></div>`;});$('count').innerHTML=parts.join('');}tick();setInterval(tick,1000);
+if(CONFIG.googleForm){const url=CONFIG.googleForm.split('?')[0];$('rsvp').append(el('iframe',{src:url+'?embedded=true',title:'RSVP form'}),el('a',{className:'btn',href:url,target:'_blank',rel:'noopener noreferrer',textContent:'Open the RSVP form'}));}
+else{
+ const SCRIPT_URL='https://script.google.com/macros/s/AKfycby8nriD6scsoBqdQHmayp4WuILyeLiwJ3P0z2do3T6meXyrDxc4TXNfRG_CfjwYzks/exec';
+ const f=el('form');f.innerHTML=`<label>Select Your Family Surname<select id="surname" required><option value="">Choose your surname</option></select></label><div id="familyMembers" hidden><h3 id="familyTitle"></h3><p id="reservedSeats"></p><p>Please select the family members attending:</p><div id="memberList"></div></div><label>Will your family attend?<select id="attendance"><option value="yes">Yes, we will attend</option><option value="no">Sorry, we cannot attend</option></select></label><button type="submit">Submit RSVP</button><p id="note" role="status" aria-live="polite"></p>`;
+ const surname=f.querySelector('#surname'),familyMembers=f.querySelector('#familyMembers'),familyTitle=f.querySelector('#familyTitle'),reservedSeats=f.querySelector('#reservedSeats'),memberList=f.querySelector('#memberList'),attendance=f.querySelector('#attendance'),note=f.querySelector('#note'),submitButton=f.querySelector('button[type="submit"]');
+ Object.keys(FAMILY_LIST).forEach(family=>surname.append(el('option',{value:family,textContent:family})));
+ function updateAttendance(){const declined=attendance.value==='no';familyMembers.querySelectorAll('input[type="checkbox"]').forEach(box=>{box.disabled=declined;if(declined)box.checked=false;});}
+ surname.addEventListener('change',()=>{const family=surname.value;memberList.replaceChildren();note.textContent='';familyMembers.hidden=!family;if(!family)return;const members=FAMILY_LIST[family];familyTitle.textContent=family+' Family';reservedSeats.textContent=`You have ${members.length} reserved seat(s).`;members.forEach(name=>{const label=el('label'),box=el('input',{type:'checkbox',value:name});label.append(box,document.createTextNode(name));memberList.append(label);});updateAttendance();});
+ attendance.addEventListener('change',()=>{updateAttendance();note.textContent='';});
+ f.addEventListener('submit',async e=>{e.preventDefault();if(!surname.value){note.textContent='Please select your surname.';return;}const selected=[...memberList.querySelectorAll('input:checked')].map(box=>box.value);if(attendance.value==='yes'&&!selected.length){note.textContent='Please select at least one attendee.';return;}const response={family:surname.value,attendance:attendance.value,attendees:attendance.value==='yes'?selected:[]};submitButton.disabled=true;note.textContent='Submitting your RSVP...';try{await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(response)});note.textContent='Your RSVP was sent, but automatic confirmation is unavailable. Please contact the host to verify it was recorded.';}catch(error){note.textContent='Unable to send RSVP. Please try again.';}finally{submitButton.disabled=false;}});
+ $('rsvp').append(f);
+}
+let audio,ctx,timer,step=0,playing=false;const chords=[[294,370,440],[220,277,330],[247,294,370],[185,220,277],[196,247,294],[147,185,220],[196,247,294],[220,277,330]];
+function playNote(){const c=chords[Math.floor(step/4)%8],frequency=[c[0],c[1],c[2],c[0]*2][step%4]*2;step++;const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=frequency;g.gain.setValueAtTime(.08,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+1.2);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+1.2);}
+async function setMusic(on){try{if(CONFIG.music){if(!audio){audio=new Audio(CONFIG.music);audio.loop=true;}if(on)await audio.play();else audio.pause();}else{if(on){ctx??=new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();clearInterval(timer);playNote();timer=setInterval(playNote,450);}else{clearInterval(timer);timer=null;if(ctx)await ctx.suspend();}}playing=on;}catch(error){playing=false;clearInterval(timer);console.warn('Music could not start:',error);} $('musicText').textContent=playing?'Pause music':'Play music';$('music').setAttribute('aria-pressed',String(playing));}
+$('music').addEventListener('click',()=>setMusic(!playing));
+$('seal').addEventListener('click',()=>{$('seal').disabled=true;$('cover').classList.add('open');setMusic(true);setTimeout(()=>{$('cover').hidden=true;$('invite').hidden=false;window.scrollTo(0,0);},window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:1300);});
+if(location.hash==='#countdown'){$('cover').hidden=true;$('invite').hidden=false;window.addEventListener('load',()=>$('countdown').scrollIntoView({behavior:'smooth',block:'start'}));}
+</script></body></html>
